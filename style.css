@@ -10,7 +10,7 @@ body {
     margin: 2rem auto;
     padding: 1rem;
     box-shadow: 0 0 2rem rgba(255, 248, 220, 0.85);
-    background-image: url("../Images/grunge-paper-background.jpg");
+    background-image: url("grunge-paper-background.jpg");
     background-color: rgb(134, 109, 79);
     background-repeat: no-repeat;
     background-attachment: fixed;
@@ -212,4 +212,5 @@ a:active {
 
 html {
     box-shadow: 0 0 2rem black inset;
+
 }
